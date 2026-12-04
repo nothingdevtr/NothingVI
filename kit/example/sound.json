@@ -1,0 +1,30 @@
+{
+ "voice": "work/voice.wav",
+ "music": {
+  "style": "anadolu",
+  "start": 0.0,
+  "sting": false,
+  "level_db": -15,
+  "sections": [
+   { "t": 0.0, "db": -15 },
+   { "t": 6.0, "db": -19 },
+   { "t": 15.0, "db": -17 },
+   { "t": 21.0, "db": -13 },
+   { "t": 30.0, "db": -11 }
+  ]
+ },
+ "duck": { "depth_db": -10, "thr_db": -38, "attack": 0.05, "release": 0.38 },
+ "sfx": [
+  { "t": 0.08, "kind": "riser", "gain_db": -6 },
+  { "t": 2.2, "kind": "chime", "gain_db": -6 },
+  { "t": 7.0, "kind": "swish", "gain_db": -4 },
+  { "t": 8.4, "kind": "thud", "gain_db": -6 },
+  { "t": 12.0, "kind": "whoosh", "gain_db": -5 },
+  { "t": 13.1, "kind": "stamp", "gain_db": -5 },
+  { "t": 16.5, "kind": "whoosh", "gain_db": -6 },
+  { "t": 17.2, "kind": "heartbeat", "gain_db": -8 },
+  { "t": 23.5, "kind": "wind", "gain_db": -14 },
+  { "t": 25.0, "kind": "chime", "gain_db": -7 },
+  { "t": 30.2, "kind": "ding", "gain_db": -5 }
+ ]
+}
